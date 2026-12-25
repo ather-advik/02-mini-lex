@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "02-mini-lex"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software; review authorship before citation."
+abstract: "A small lexer for numeric literals, identifiers, whitespace and arithmetic operators. Tokens include kind, source text and starting offset. Unknown characters raise a location-bearing `SyntaxError`."
